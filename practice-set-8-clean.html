@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Practice Set 8</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+
+    nav {
+      display: flex;
+      justify-content: space-evenly;
+      background-color: #222;
+      padding: 15px;
+    }
+    nav a { color: white; text-decoration: none; font-size: 20px; }
+
+    #outer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 300px;
+      height: 300px;
+      background-color: lightgray;
+      margin: 20px 0;
+    }
+    #inner { width: 100px; height: 100px; background-color: tomato; }
+
+    #demo {
+      display: flex;
+      align-items: center;
+      height: 200px;
+      background-color: lightblue;
+    }
+    #demo div { width: 60px; height: 60px; background-color: navy; margin: 5px; }
+    #demo #special { align-self: flex-end; background-color: crimson; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div id="outer"><div id="inner"></div></div>
+
+  <div id="demo">
+    <div></div>
+    <div id="special"></div>
+    <div></div>
+  </div>
+
+</body>
+</html>

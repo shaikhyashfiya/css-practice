@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Practice Set 9</title>
+  <style>
+    #box { height: 200px; background-color: gray; }
+
+    @media (min-width: 600px) {
+      #box { background-color: blue; }
+    }
+
+    @media (max-width: 600px) {
+      #box { background-color: green; }
+    }
+
+    @media (min-width: 400px) and (max-width: 600px) {
+      #box { background-color: red; }
+    }
+
+    @media (min-width: 600px) and (max-width: 900px) {
+      #box { background-color: pink; }
+    }
+
+  </style>
+</head>
+<body>
+  <div id="box"></div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Practice Set 5</title>
+  <style>
+    
+    html { font-size: 20px; }
+    body { margin: 0; }
+
+    #parent {
+      width: 400px;
+      background-color: lightgray;
+      padding: 10px;
+    }
+    #child {
+      width: 50%;
+      background-color: orange;
+    }
+
+    #outer { font-size: 2rem; background-color: lightblue; }
+    #inner { font-size: 2em;  background-color: lightgreen; }
+
+    #screen {
+      height: 50vh;
+      width: 100vw;
+      background-color: teal;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="parent">
+    Parent (400px)
+    <div id="child">Child (50% of parent)</div>
+  </div>
+
+  <div id="outer">
+    Outer: 2rem = 40px
+    <div id="inner">Inner: 2em = 80px</div>
+  </div>
+
+  <div id="screen"></div>
+
+</body>
+</html>

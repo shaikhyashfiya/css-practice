@@ -1,0 +1,25 @@
+* {
+  color: blue;
+}
+
+#box {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+}
+
+.heading {
+  color: red;
+}
+
+.btn-green {
+  background-color: green;
+  color: white;
+}
+
+.para {
+  color: orange;
+}
+#para-id {
+  color: purple; 
+}

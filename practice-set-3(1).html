@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Practice Set 3</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; }
+
+    nav {
+      height: 60px;
+      background-color: #0f1111;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+    }
+    .links {
+      display: flex;
+      gap: 200px;          
+      margin-left: 60px;
+    }
+    .search { margin-left: auto; }
+    nav a {
+      white-space: nowrap;
+      color: white;
+      font-size: 25px;     
+      text-decoration: none;
+    }
+    nav input {
+      height: 30px;
+      font-size: 16px;
+    }
+    nav button {
+      height: 36px;
+      background-color: #f08804;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .search { display: flex; }
+
+    #circle {
+      height: 100px;
+      width: 100px;
+      background-color: green;
+      border-radius: 50%;
+      margin: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#">amazon.in</a>
+    <div class="links">
+      <a href="#">Account</a>
+      <a href="#">My Cart</a>
+      <a href="#">Contact Us</a>
+    </div>
+    <div class="search">
+      <input type="text" placeholder="search...">
+      <button>Search</button>
+    </div>
+  </nav>
+
+  <div id="circle"></div>
+
+</body>
+</html>

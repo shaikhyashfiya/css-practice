@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Practice Set 6</title>
+  <style>
+    
+    #shifted {
+      position: relative;
+      top: 20px;
+      left: 20px;
+      width: 100px;
+      height: 100px;
+      background-color: orange;
+    }
+
+    #parent {
+      position: relative;
+      width: 300px;
+      height: 200px;
+      margin-top: 40px;
+      background-color: lightgray;
+    }
+    #boxA {
+      position: relative;     
+      width: 120px;
+      height: 120px;
+      background-color: red;
+      z-index: 2;             
+    }
+    #boxB {
+      position: absolute;
+      top: 50px;
+      left: 50px;
+      width: 120px;
+      height: 120px;
+      background-color: blue;
+      z-index: 1;             
+    }
+  </style>
+</head>
+<body>
+
+  <div id="shifted"></div>
+
+  <div id="parent">
+    <div id="boxA">A (z=2)</div>
+    <div id="boxB">B (z=1)</div>
+  </div>
+
+</body>
+</html>
